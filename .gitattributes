@@ -1,0 +1,4 @@
+# gradlew debe conservar saltos de línea Unix para que corra en Mac/Linux
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
